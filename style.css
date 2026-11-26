@@ -7,95 +7,24 @@ body {
   font-family: 'Architects Daughter', arial;
   font-size: 16px;
   max-width: 100%;
-  background-image: url('asset/cottonbg.png');
+  background-image: url('asset/bg.png');
   background-color: #fcc;
   color: #f89;
   background-repeat: no-repeat;
   background-attachment: fixed;
-  background-size: 150%;
+  background-size: cover;
   background-position: right top; }
 
 p, h1, h2 { text-align: center; }
 
-.left {
-  background-color: #ffffffbb;
-  position: fixed;
-  top: 0%;
-  left: 0%;
+.dash {
+  width: 100%;
   height: 100%;
-  width: 20vw;
-  font-size: 2rem;
-  padding: auto;
-  z-index: -1; }
-
-.socials {
-  position: absolute;
-  bottom: 0%;
-  margin: 10%;
-  max-width: 80%;
-  background-color: #ff889944;
-  border-radius: 20px; }
-.socials a {
-  position: relative;
-  left: 5%;
-  margin: 5% 2%;
-  display: inline-block;
-  max-width: 42%;
-  height: 3.6vw; }
-.socials img {
-  max-width: 100%;
-  height: 100%; }
-
-div.button {
-  display: block;
-  position: static;
-  margin: auto;
-  width: 16vw;
-  height: 2.5vw;
-  overflow: hidden;  }
-a.button {
-  display: block;
-  position: absolute;
-  margin: 10%;
-  text-align: center;
-  max-width: 80%;
-  background-color: #ff889944;
-  border-radius: 20px;
-  color: #f89;
-  text-decoration: none; }
-.buttona {
-  bottom: 25vw;
-  font-size: 1.65vw; }
-.buttonb {
-  bottom: 12vw;
-  font-family: sans;
-  font-size: 2.15vw; }
-.buttonc {
-  bottom: 15vw;
-  font-family: rumble;
-  font-size: 1.95vw; }
-
-.tab {
-  margin: 0%;
-  position: absolute;
-  width: 20vw;
-  height: 7vw;
-  text-align: center;
-  padding-top: 0vw;
-  font-size: 5vw;
-  background-color: #ff889944; }
-.taba { top: 1vw; }
-.tabb { top: 10vw; } 
-
-.right {
+  top: 0; left: 0;
   position: fixed;
-  overflow: scroll;
-  top: 0%;
-  right: 0%;
-  width: 80vw;
-  height: 100vw; }
-#bio {
-  position: absolute;
-  padding: 3vw;
-  font-size: 4vw;
-  text-shadow: -.2vw 0 2px #fcc, 0 .2vw 2px #fcc, .2vw 0 2px #fcc, 0 -.2vw 2px #fcc; }
+  display: flex; }
+.dash img {
+  max-width: 20%;
+  margin: auto;
+  outline: thick ridge #967E82;
+  border-radius: 50%; }
