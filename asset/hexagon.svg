@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="104mm" height="92.4mm" viewBox="0 0 104 92.4">
+  <title>Hexagon of six triangles SVG</title>
+  <desc>Free cut file from https://www.plotcaster.com/svg/hexagon/triangles/. The drawing is 100 by 88.4 mm.</desc>
+  <g id="cut" fill="#000000" fill-rule="evenodd" stroke="none">
+    <path d="M102 44.4L55.13 44.4L78.56 3.81L102 44.4ZM102 48.01L78.56 88.6L55.13 48.01L102 48.01ZM75.44 90.41L28.56 90.41L52 49.82L75.44 90.41ZM48.87 48.01L25.44 88.6L2 48.01L48.87 48.01ZM48.87 44.4L2 44.4L25.44 3.81L48.87 44.4ZM75.44 2L52 42.59L28.56 2L75.44 2Z"/>
+  </g>
+</svg>
