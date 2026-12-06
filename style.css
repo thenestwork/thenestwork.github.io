@@ -68,8 +68,8 @@ a {
   background-color: #d3b9c1;
   border-color: #ebbdcb;
   border-radius: 50%;
-  width: 5vw; min-width: 5vw; min-height: 5vw;
-  & img { width: 3vw; } }
+  width: min(9.6vh,9.6vw); min-width: min(9.6vh,9.6vw); min-height: min(9.6vh,9.6vw);
+  & img { width: min(5.76vw,5.76vh); } }
 
 :has(.pfp:hover, .nav:hover, .g:hover, .p:hover) :is(a.g, a.p), :has(.pfp:active, .nav:active, .g:active, .p:active) :is(a.g, a.p) {
   transform: translate(370%);
@@ -82,11 +82,11 @@ a {
   display: flex; opacity: 0; }
 
 :has(.g:hover) a.g, :has(.g:active) a.g {
-  transform: translate(410%); opacity: 1; }
+  transform: translate(min(44vh,44vw)); opacity: 1; }
 :has(.p:hover) a.p, :has(.p:active) a.p {
-  transform: translate(410%); opacity: 1; }
+  transform: translate(min(44vh,44vw)); opacity: 1; }
 :has(.s:hover) a.s, :has(.s:active) a.s {
-  transform: translate(-410%); opacity: 1; }
+  transform: translate(max(-44vh,-44vw)); opacity: 1; }
 
 :has(.p:hover) a.p.x1, :has(.p:active) a.p.x1 { rotate: 29deg; & img { rotate: -29deg; } }
 :has(.g:hover) a.g.x1, :has(.g:active) a.g.x1 { rotate: -29deg; & img { rotate: 29deg; } }
@@ -97,16 +97,6 @@ a {
 :has(.s:hover) a.s.x4, :has(.s:active) a.s.x4 { rotate: -72.5deg; & img { rotate: 72.5deg; } }
 :has(.s:hover) a.s.x5, :has(.s:active) a.s.x5 { rotate: -87deg; & img { rotate: 87deg; } }
 :has(.s:hover) a.s.x6, :has(.s:active) a.s.x6 { rotate: -101.5deg; & img { rotate: 101.5deg; } }
-@media (min-width: 768px) {
-  a.p.x1 { rotate: 29deg !important; & img { rotate: -29deg !important; } }
-  a.g.x1 { rotate: -29deg !important; & img { rotate: 29deg !important; } }
-  a.g.x2 { rotate: -43.5deg !important; & img { rotate: 43.5deg !important; } }
-  a.s.x1 { rotate: -29deg !important; & img { rotate: 29deg !important; } }
-  a.s.x2 { rotate: -43.5deg !important; & img { rotate: 43.5deg !important; } }
-  a.s.x3 { rotate: -58deg !important; & img { rotate: 58deg !important; } }
-  a.s.x4 { rotate: -72.5deg !important; & img { rotate: 72.5deg !important; } }
-  a.s.x5 { rotate: -87deg !important; & img { rotate: 87deg !important; } }
-  a.s.x6 { rotate: -101.5deg !important; & img { rotate: 101.5deg !important; } } }
 
 div.g {
   align-self: center;
