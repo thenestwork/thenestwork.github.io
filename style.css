@@ -25,7 +25,7 @@ body {
   outline: thick inset #967E82;
   border-radius: 50%;
   &:hover { outline-style: outset; transform: scale(1.1); } }
-:has(.pfp:hover, .nav:hover) .pfp { outline-style: outset; }
+:has(.pfp:hover, .nav:hover), :has(.pfp:active, .nav:active) .pfp { outline-style: outset; }
 
 .nav {
   width: 42%; height: 30%;
@@ -35,7 +35,7 @@ body {
   padding: 2.5% 2vw;
   border: thick outset;
   border-radius: 5rem;}
-.nav:hover {
+.nav:hover, .nav:active {
   border-style: inset;
   opacity: 0.75; }
 .nav.b, .nav.g { cursor: pointer; }
@@ -48,16 +48,16 @@ body {
   background-color: #ddbcb8;
   border-color: #f1c5bf;
   transform: translate(50%) scale(70%);
-  &:hover { transform: translate(-10%) !important; } }
+  &:hover, &:active { transform: translate(-10%) !important; } }
 .l img { left: 30%; }
 .r {
   text-align: right;
   background-color: #c8b6ca;
   border-color: #ddbee0;
   transform: translate(-50%) scale(70%);
-  &:hover { transform: translate(10%) !important; } }
+  &:hover, &:active { transform: translate(10%) !important; } }
 .r img { right: 42.5%; }
-:has(.pfp:hover, .nav:hover, :is(.s, .g, .p):hover) .nav { transform: translate(0%); }
+:has(.pfp:hover, .nav:hover, :is(.s, .g, .p):hover) .nav, :has(.pfp:active, .nav:active, :is(.s, .g, .p):active) .nav { transform: translate(0%); }
 
 a {
   position: fixed;
@@ -71,48 +71,48 @@ a {
   width: 5vw; min-width: 5vw; min-height: 5vw;
   & img { width: 3vw; } }
 
-:has(.pfp:hover, .nav:hover, .g:hover, .p:hover) :is(a.g, a.p) {
+:has(.pfp:hover, .nav:hover, .g:hover, .p:hover) :is(a.g, a.p), :has(.pfp:active, .nav:active, .g:active, .p:active) :is(a.g, a.p) {
   transform: translate(370%);
   display: flex; opacity: 0;
   &.p {rotate: 14deg;} 
   &.g {rotate: -14deg;} }
-:has(.pfp:hover, .nav:hover, .s:hover) a.s {
+:has(.pfp:hover, .nav:hover, .s:hover) a.s, :has(.pfp:active, .nav:active, .s:active) a.s {
   transform: translate(-370%);
   rotate: -14deg;
   display: flex; opacity: 0; }
 
-:has(.g:hover) a.g {
+:has(.g:hover) a.g, :has(.g:active) a.g {
   transform: translate(410%); opacity: 1; }
-:has(.p:hover) a.p {
+:has(.p:hover) a.p, :has(.p:active) a.p {
   transform: translate(410%); opacity: 1; }
-:has(.s:hover) a.s {
+:has(.s:hover) a.s, :has(.s:active) a.s {
   transform: translate(-410%); opacity: 1; }
 
-:has(.p:hover) a.p.x1 { rotate: 29deg; & img { rotate: -29deg; } }
-:has(.g:hover) a.g.x1 { rotate: -29deg; & img { rotate: 29deg; } }
-:has(.g:hover) a.g.x2 { rotate: -43.5deg; & img { rotate: 43.5deg; } }
-:has(.s:hover) a.s.x1 { rotate: -29deg; & img { rotate: 29deg; } }
-:has(.s:hover) a.s.x2 { rotate: -43.5deg; & img { rotate: 43.5deg; } }
-:has(.s:hover) a.s.x3 { rotate: -58deg; & img { rotate: 58deg; } }
-:has(.s:hover) a.s.x4 { rotate: -72.5deg; & img { rotate: 72.5deg; } }
-:has(.s:hover) a.s.x5 { rotate: -87deg; & img { rotate: 87deg; } }
-:has(.s:hover) a.s.x6 { rotate: -101.5deg; & img { rotate: 101.5deg; } }
+:has(.p:hover) a.p.x1, :has(.p:active) a.p.x1 { rotate: 29deg; & img { rotate: -29deg; } }
+:has(.g:hover) a.g.x1, :has(.g:active) a.g.x1 { rotate: -29deg; & img { rotate: 29deg; } }
+:has(.g:hover) a.g.x2, :has(.g:active) a.g.x2 { rotate: -43.5deg; & img { rotate: 43.5deg; } }
+:has(.s:hover) a.s.x1, :has(.s:active) a.s.x1 { rotate: -29deg; & img { rotate: 29deg; } }
+:has(.s:hover) a.s.x2, :has(.s:active) a.s.x2 { rotate: -43.5deg; & img { rotate: 43.5deg; } }
+:has(.s:hover) a.s.x3, :has(.s:active) a.s.x3 { rotate: -58deg; & img { rotate: 58deg; } }
+:has(.s:hover) a.s.x4, :has(.s:active) a.s.x4 { rotate: -72.5deg; & img { rotate: 72.5deg; } }
+:has(.s:hover) a.s.x5, :has(.s:active) a.s.x5 { rotate: -87deg; & img { rotate: 87deg; } }
+:has(.s:hover) a.s.x6, :has(.s:active) a.s.x6 { rotate: -101.5deg; & img { rotate: 101.5deg; } }
 
 div.g {
   align-self: center;
   position: fixed; display: none;
   z-index: -1; bottom: 60%; right: 29%;
   height: 25vh; width: 20vh; }
-:has(.g:hover) div.g { display: block; }
+:has(.g:hover) div.g, :has(.g:active) div.g { display: block; }
 div.s {
   align-self: center;
   position: fixed; display: none;
   z-index: -1; top: 63%; left: 29%;
   height: 32vh; width: 55vh; }
-:has(.s:hover) div.s { display: block; }
+:has(.s:hover) div.s, :has(.s:active) div.s { display: block; }
 div.p {
   align-self: center;
   position: fixed; display: none;
   z-index: -1; top: 60%; right: 29%;
   height: 15vh; width: 15vh; }
-:has(.p:hover) div.p { display: block; }
+:has(.p:hover) div.p, :has(.p:active) div.p { display: block; }
