@@ -24,8 +24,8 @@ body {
   align-self: center;
   outline: thick inset #967E82;
   border-radius: 50%;
-  &:hover { outline-style: outset; transform: scale(1.1); } }
-:has(.pfp:hover, .nav:hover), :has(.pfp:active, .nav:active) .pfp { outline-style: outset; }
+  &:hover, &:active { outline-style: outset; transform: scale(1.1); } }
+:has(.pfp:hover, .nav:hover) .pfp, :has(.pfp:active, .nav:active) .pfp { outline-style: outset; }
 
 .nav {
   width: 42%; height: 30%;
