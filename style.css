@@ -97,6 +97,16 @@ a {
 :has(.s:hover) a.s.x4, :has(.s:active) a.s.x4 { rotate: -72.5deg; & img { rotate: 72.5deg; } }
 :has(.s:hover) a.s.x5, :has(.s:active) a.s.x5 { rotate: -87deg; & img { rotate: 87deg; } }
 :has(.s:hover) a.s.x6, :has(.s:active) a.s.x6 { rotate: -101.5deg; & img { rotate: 101.5deg; } }
+@media (prefers-reduced-motion: reduce) {
+  a.p.x1 { rotate: 29deg !important; & img { rotate: -29deg !important; } }
+  a.g.x1 { rotate: -29deg !important; & img { rotate: 29deg !important; } }
+  a.g.x2 { rotate: -43.5deg !important; & img { rotate: 43.5deg !important; } }
+  a.s.x1 { rotate: -29deg !important; & img { rotate: 29deg !important; } }
+  a.s.x2 { rotate: -43.5deg !important; & img { rotate: 43.5deg !important; } }
+  a.s.x3 { rotate: -58deg !important; & img { rotate: 58deg !important; } }
+  a.s.x4 { rotate: -72.5deg !important; & img { rotate: 72.5deg !important; } }
+  a.s.x5 { rotate: -87deg !important; & img { rotate: 87deg !important; } }
+  a.s.x6 { rotate: -101.5deg !important; & img { rotate: 101.5deg !important; } } }
 
 div.g {
   align-self: center;
